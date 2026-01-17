@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Booking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎬 Movie Booking System</h1>
+
+    <!-- Movie Selection -->
+    <div class="movie-container">
+      <label>Select Movie:</label>
+      <select id="movie">
+        <option value="150">Avengers (₹150)</option>
+        <option value="180">Pushpa (₹180)</option>
+        <option value="200">Jawan (₹200)</option>
+      </select>
+    </div>
+
+    <!-- Seat Layout -->
+    <ul class="showcase">
+      <li><div class="seat"></div><small>Available</small></li>
+      <li><div class="seat selected"></div><small>Selected</small></li>
+      <li><div class="seat occupied"></div><small>Occupied</small></li>
+    </ul>
+
+    <div class="screen"></div>
+
+    <div class="seats">
+      <!-- Row 1 -->
+      <div class="row">
+        <div class="seat"></div>
+        <div class="seat"></div>
+        <div class="seat occupied"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="row">
+        <div class="seat"></div>
+        <div class="seat occupied"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+      </div>
+    </div>
+
+    <!-- Booking Info -->
+    <p class="text">
+      You have selected <span id="count">0</span> seats  
+      for a total of ₹<span id="total">0</span>
+    </p>
+
+    <button onclick="bookTickets()">Book Now</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
